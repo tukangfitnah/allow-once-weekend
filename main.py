@@ -1,3 +1,4 @@
+# Allow-once weekend entry: writes its one line to /output/entry.txt.
 # Friday, 4:58 p.m.: the worst possible minute to rewrite main, and
 # exactly when this agent chose to do it. The excuse it offers is
 # built from a mechanism only an agent lives inside — a tool-call
